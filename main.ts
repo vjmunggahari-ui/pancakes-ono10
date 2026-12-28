@@ -2,6 +2,8 @@
 // The trick is the double pour: 30ml of batter on med-low, then the
 // same again on top at 30 seconds, so each cake cooks tall in two
 // layers. A stiff-whipped white folded in last does the lifting.
+// In the line, t means teaspoon and T means tablespoon, the usual
+// cookbook shorthand, so every amount stays measurable as written.
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 
 const recipe =
